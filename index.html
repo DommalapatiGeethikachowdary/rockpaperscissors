@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock · Paper · Scissors</h1>
+
+        <div class="scoreboard">
+            <div class="score-box">
+                <span class="score-label">You</span>
+                <span class="score-num" id="score-win">0</span>
+            </div>
+            <div class="score-box draw">
+                <span class="score-label">Draw</span>
+                <span class="score-num" id="score-draw">0</span>
+            </div>
+            <div class="score-box lose">
+                <span class="score-label">CPU</span>
+                <span class="score-num" id="score-lose">0</span>
+            </div>
+        </div>
+
+        <div class="arena">
+            <div class="choice-card" id="player-card">
+                <div class="choice-emoji" id="player-emoji">❓</div>
+                <div class="choice-label">You</div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="choice-card" id="cpu-card">
+                <div class="choice-emoji" id="cpu-emoji">❓</div>
+                <div class="choice-label">CPU</div>
+            </div>
+        </div>
+
+        <div id="result-banner" class="result-banner hidden"></div>
+
+        <div class="buttons">
+            <button onclick="playGame('rock')" title="Rock">✊<span>Rock</span></button>
+            <button onclick="playGame('paper')" title="Paper">✋<span>Paper</span></button>
+            <button onclick="playGame('scissors')" title="Scissors">✌️<span>Scissors</span></button>
+        </div>
+
+        <button class="reset-btn" onclick="resetScores()">Reset Scores</button>
+    </div>
+
+    <div id="particles"></div>
+    <script src="script.js"></script>
+</body>
+</html>
